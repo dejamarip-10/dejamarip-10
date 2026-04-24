@@ -1,0 +1,114 @@
+/* Background image for body (assignment requirement) */
+body {
+    background-image: url("img/background.jpg"); /* you can change image */
+    background-size: cover;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* Container */
+#container {
+    width: 90%;
+    margin: auto;
+}
+
+/* Header */
+#hd {
+    background-color: #ffcccc;
+    padding: 50px; /* REQUIRED */
+    margin: 10px;
+    opacity: 0.8; /* REQUIRED */
+    position: relative;
+    text-align: center;
+}
+
+/* Profile Picture */
+.profile-pic {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 120px;
+    border-radius: 10px;
+}
+
+/* Left Navigation */
+#lnav {
+    background-color: #ffd9d9;
+    width: 150px;
+    float: left;
+    padding: 10px; /* REQUIRED */
+    margin: 10px;
+    opacity: 0.8;
+    min-height: 400px;
+}
+
+/* Body */
+#bd {
+    background-color: #ffffff;
+    margin-left: 190px;
+    margin-right: 190px;
+    padding: 10px; /* REQUIRED */
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* Right Navigation */
+#rnav {
+    background-color: #ffd9d9;
+    width: 150px;
+    float: right;
+    padding: 10px; /* REQUIRED */
+    margin: 10px;
+    opacity: 0.8;
+    min-height: 400px;
+}
+
+/* Footer */
+#ft {
+    background-color: #ffcccc;
+    clear: both;
+    padding: 10px; /* REQUIRED */
+    margin: 10px;
+    opacity: 0.8;
+}
+
+/* Hyperlink Styling (Rubric Requirement) */
+a {
+    color: blue;
+    text-decoration: underline;
+    font-size: 16px;
+}
+
+a:hover {
+    color: blue;
+    font-size: 20px; /* bigger on hover */
+}
+
+a:visited {
+    color: purple;
+    font-size: 16px;
+}
+
+/* Horizontal Footer List (Rubric Requirement) */
+.hList {
+    text-align: center;
+    position: relative;
+}
+
+.hList ul {
+    margin: 0px;
+    padding: 0px;
+}
+
+.hList li {
+    display: inline;
+    margin: 0px 10px 0px 10px;
+}
+
+/* Table Styling */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 8px;
+}
